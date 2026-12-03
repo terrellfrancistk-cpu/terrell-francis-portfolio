@@ -1,7 +1,7 @@
 # CLOUD_SETUP — Claude Code cloud has no GUI browser
 
 **Date:** Friday, Nov 13, 2026, America/Chicago  
-**Where this work runs:** A Claude Code cloud session at claude.ai/code, opened on the app's GitHub repo, so Terrell can follow it from any device. That environment has a terminal and the repo. It does **not** have a GUI browser, a signed-in Play Console, App Store Connect, Rork, or Porkbun session.
+**Where this work runs:** A Claude Code cloud session at claude.ai/code, opened on the app's GitHub repo, so Terrell can follow it from any device. That environment has a terminal and the repo. It does **not** have a GUI browser, a signed-in Play Console, App Store Connect, the app builder, or Porkbun session.
 
 **Rule #1:** Never remove features, screens, files, code, data, DB tables or columns, routes, dependencies, or assets without Terrell's explicit approval. Add or fix only. Proposed deletions go in `PROPOSED_REMOVALS.md` and wait. Bypass permissions do not grant removal.
 
@@ -111,7 +111,7 @@ Typical House Officer / box items:
 
 - Google Play Console: demo login, Data safety, declarations, review replies, resubmit (never without Terrell's OK).
 - App Store Connect: review replies, TestFlight, screenshots, IAP, resubmit (never without OK). Several apps carry an Extended Review warning — no resubmit without a substantial change and Terrell's own words.
-- Rork cloud simulators and any Rork rebuild (credits need OK). GitHub remains the source of truth.
+- App-builder cloud simulators and any app-builder rebuild (credits need OK). GitHub remains the source of truth.
 - Porkbun, DNS, GitHub Connect, or a `porkbun-live` publish (tkhub.app deploys on push — do not push there).
 - Visual QA on a real phone, foldable hinge, VoiceOver / TalkBack, NFC / background-modes demo video.
 - Turnstile / captcha challenges that block headless login.

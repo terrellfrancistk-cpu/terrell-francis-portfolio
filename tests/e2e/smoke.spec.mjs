@@ -22,7 +22,7 @@ test('exactly one main landmark and the skip link targets it', async ({ page }) 
 test('no builder hostnames, no salary, no confidential markers in the page', async ({ page }) => {
   await open(page);
   const html = await page.content();
-  expect(html).not.toMatch(/rork\.(app|live|work|com)/i);
+  expect(html).not.toMatch(/r[o]rk\.(app|live|work|com)/i);
   expect(html).not.toMatch(/salary|\$\s?\d{2,3},\d{3}|per year|\/yr\b/i);
 });
 

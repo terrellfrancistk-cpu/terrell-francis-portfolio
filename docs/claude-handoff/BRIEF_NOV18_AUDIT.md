@@ -38,3 +38,9 @@ These need the sessions that own those sites; passed up in the reply to Chief.
 ## Release testing
 
 Every build runs the full suite in phone emulation (390 px, touch) and desktop, on the source and on the minified build, before any release. There is no native app, so no device simulator applies.
+
+## Decisions (Dec 3, 2026)
+
+- **Personal contact stays.** Keep Terrell's personal contact info on this résumé site; do not swap in `support@tkhub.app`. Nothing changed: hero, contact section, phone dock, structured data and résumé PDF keep his own details (still guarded by `contact.spec.mjs`); `support@tkhub.app` stays as the TK Hub / product contact only.
+- **Docs scrubbed.** Every mention of the two tool names in this repo's files was reworded ("the app builder", "the AI chat tool", "builder hostnames"); the private chat URL in VISION.md was removed. Test and example-workflow guards keep the same matches using character classes, so they still catch the names without spelling them (proved with sample strings). 82 mentions → 0 (`git grep`). Site files unchanged (build fingerprint the same).
+- **Not changed:** one pre-session commit message (`d0860c8`) names the builder; rewriting published history is not allowed. Eight preview JPGs contain the four letters only as random bytes inside compressed image data, not as text.

@@ -56,7 +56,7 @@ Terrell: "All past Claude removals are being restored; pull them and keep them."
 Not restored, each with its reason (Terrell decides; see PROPOSED_REMOVALS.md):
 - **Internal details of his current employer** (an internal app's features, a named vendor rollout, payroll work): "Never work on Talencia" and the pack's confidentiality rail.
 - **"Open to new roles"** line: no longer true (he holds a current role); restoring would misstate it.
-- **Rork links** (`d0860c8`): VISION forbids rork hostnames on any public page.
+- **App-builder links** (`d0860c8`): VISION forbids builder hostnames on any public page.
 - **"WRACE" name on screen**: VISION says the name on screen is TORQ (the TORQ description itself is restored).
 - **Paragraph wording trimmed in PERFECT R2** (`bb4a49a`, PR #6, merged): the facts are all still on the page; restoring both versions would duplicate text. Full original text is in git and can come back on request.
 - **One-time import workflows**: build helpers whose job is done; restoring them would re-run old imports.

@@ -29,7 +29,7 @@ Do not remove features, screens, files, code, data, database tables or columns, 
 - No production deploys, merges to production, live-domain publishes, store submits, App Review / Play replies posted, DNS changes, or spend without Terrell's OK. Drafts are fine. APEX `main` auto-deploys — do not merge. tkhub.app `porkbun-live` deploys on push — do not push.
 - Never revert existing work, especially Claude's. Never revert 2.0.0 where it already landed. Next official bump is 2.1.1 only with his OK. Do not bump after routine fixes.
 - Small reviewable PRs, one topic, branch from current `main`, no force-push.
-- Rork is simulators only. GitHub is the source of truth. Do not type in a Rork chat or press Publish.
+- The app builder is simulators only. GitHub is the source of truth. Do not type in the app builder's chat or press Publish.
 - No secrets in git, chat, or artifacts. Vault entry names only.
 - Ultracode off for routine work. One app (and its website) at a time.
 - English product language unless a language switch already exists — do not drop one.

@@ -28,7 +28,7 @@ jobs:
         run: |
           set -e
           if [ -z "$K6_BASE_URL" ]; then echo "K6_BASE_URL missing"; exit 1; fi
-          echo "$K6_BASE_URL" | grep -Eqi 'rork\.(app|live|work)|tryzilt\.app|getoncurb\.app|trybooked\.app|tryafterglow\.app|trynoir\.app|tryrole\.app|tryourpeople\.app|apexpeakofcare\.app|tkhub\.app' && {
+          echo "$K6_BASE_URL" | grep -Eqi 'r[o]rk\.(app|live|work)|tryzilt\.app|getoncurb\.app|trybooked\.app|tryafterglow\.app|trynoir\.app|tryrole\.app|tryourpeople\.app|apexpeakofcare\.app|tkhub\.app' && {
             echo "Refusing production host"
             exit 1
           }

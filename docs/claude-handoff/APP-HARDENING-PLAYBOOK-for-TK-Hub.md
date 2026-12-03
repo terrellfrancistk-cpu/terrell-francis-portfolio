@@ -2,7 +2,7 @@
 
 These Claude Code sessions are **TK Hub only**. Do not work on any other company's product here, and do not use personal Claude or other personal accounts for any non-TK-Hub employer work.
 
-Use this process on Terrell's TK Hub apps (Curb, Booked, AfterGlow, NOIR, Zilt, ROLE, APEX, Our People, TORQ, RADR, the TK Hub site, and any later TK Hub app he adds). The process is generic: security review, a separate staging database, k6 load tests, performance fixes, iOS / Android / web parity, store and privacy checks, and how to use Rork (simulators only).
+Use this process on Terrell's TK Hub apps (Curb, Booked, AfterGlow, NOIR, Zilt, ROLE, APEX, Our People, TORQ, RADR, the TK Hub site, and any later TK Hub app he adds). The process is generic: security review, a separate staging database, k6 load tests, performance fixes, iOS / Android / web parity, store and privacy checks, and how to use the app builder (simulators only).
 
 Apply it per app. Keep each app's own product rules. Do not copy another product's policy, legal questions, or vendor setups blindly.
 
@@ -21,7 +21,7 @@ Apply it per app. Keep each app's own product rules. Do not copy another product
 - Never load-test production. Never use real people's data in tests.
 - Never print, commit, or paste secrets. Keys stay in env vars or the secret store. Only publishable keys belong in the client.
 - Do not spend money, subscribe, enter a card, or buy compute without Terrell's OK.
-- No app-builder or outside-model names in user-facing text (no Rork, no Grok, and no leftover partner or template brands).
+- No app-builder or outside-model names in user-facing text (no app-builder or AI chat tool names, and no leftover partner or template brands).
 - English only. One PR per topic, plain description, branch from current `main`, squash merge, no force-push.
 - Check what already exists before writing anything new.
 
@@ -35,7 +35,7 @@ Do this on one app at a time, in this order:
 4. Phase 1 performance fixes, one PR each, measured on staging (section 4).
 5. Platform parity: iOS, Android, and web, 1-for-1 (section 5).
 6. Store and compliance checklist (section 6).
-7. Keep the Rork and working rules for the whole run (sections 7–8).
+7. Keep the app builder and working rules for the whole run (sections 7–8).
 
 Use this shape: small PRs, review first, nothing merged or applied to production until Terrell's OK.
 
@@ -244,25 +244,25 @@ Scan for, and fix:
 
 ---
 
-## 7. Rork usage
+## 7. App-builder usage
 
-**Why.** Rork is useful for cloud iOS and Android simulators. It is a poor place to edit a finished native app. Its "import from GitHub" path can rebuild the app instead of copying it, and a stale Rork copy can overwrite `main` if two-way sync is on.
+**Why.** The app builder is useful for cloud iOS and Android simulators. It is a poor place to edit a finished native app. Its "import from GitHub" path can rebuild the app instead of copying it, and a stale app-builder copy can overwrite `main` if two-way sync is on.
 
 **How**
 
 - **GitHub is the source of truth.** Claude (or House Officer) makes all code changes in GitHub.
-- **Rork is only for simulators and previews.** Do not use Rork chat for further edits. Do not publish the store build from Rork unless Terrell explicitly asks.
+- **The app builder is only for simulators and previews.** Do not use the app builder's chat for further edits. Do not publish the store build from the app builder unless Terrell explicitly asks.
 - If you import a repo to get a preview, treat that copy as **read-only**. Confirm whether anything was committed or pushed. Approve no push until someone has checked the diff.
-- After a GitHub connect: pull the latest repo into Rork first. Never let a stale Rork copy push over `main`.
-- Prefer a company-owned Rork account, not a personal one. If a project has to move, ask Rork support about a real transfer first; there is no self-serve transfer in the current docs. A clone belongs to the person who clones it. Collaborators spend the owner's credits and can read Secrets, so do not leave production secrets on a personal project.
+- After a GitHub connect: pull the latest repo into the app builder first. Never let a stale app-builder copy push over `main`.
+- Prefer a company-owned app-builder account, not a personal one. If a project has to move, ask the app builder support about a real transfer first; there is no self-serve transfer in the current docs. A clone belongs to the person who clones it. Collaborators spend the owner's credits and can read Secrets, so do not leave production secrets on a personal project.
 - Set the real bundle ID / package name in Project Settings before any store build. Confirm simulators still build with it.
 - Stop the simulator when the test is done. Credits are charged per minute while it runs (iPhone costs more than Android). Do not turn on auto top-up without a cap. Do not subscribe or buy credits without Terrell's OK. A free plan may not run simulators at all.
 - After a project lives on the right account, rotate keys that were stored in the old project's Secrets, then remove the old project and any Editor access.
 
 **Checks**
 
-- `git` history on the real repo shows no unexpected Rork commits.
-- User-facing screens have no Rork branding.
+- `git` history on the real repo shows no unexpected app-builder commits.
+- User-facing screens have no app-builder branding.
 - Simulators are stopped when idle.
 
 ---
@@ -289,5 +289,5 @@ Scan for, and fix:
 - A baseline and a post-fix smoke test are on file. Tier 1 is either passed on a paid database or explicitly waiting on approval.
 - iOS, Android, and web match, or the remaining gaps are listed with PRs and no removals pending without OK.
 - Compliance checklist is filled, store drafts are ready, and nothing has been submitted without OK.
-- Rork, if used, is simulator-only and not pushing to `main`.
+- The app builder, if used, is simulator-only and not pushing to `main`.
 

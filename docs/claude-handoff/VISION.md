@@ -1,7 +1,7 @@
 # VISION — What Terrell wants the whole TK Hub house to be
 
-**Source:** Official export from the TKHub Solutions Grok chat on Terrell's personal Grok account: `tkhub-solutions-vision.md`  
-**Chat:** https://grok.com/c/afbc1359-e2d0-498c-8bb6-e4ca52bd1ddb  
+**Source:** Official export from the TKHub Solutions planning chat on Terrell's personal AI chat account: `tkhub-solutions-vision.md`  
+**Chat:** link kept privately by Terrell (not stored in this public repo)  
 **Packed:** Friday, Nov 13, 2026, America/Chicago  
 
 This file sits on top of each app `SPEC.md`. If a product rule in the spec is tighter, the product rule wins. Do not invent a feature this file does not lock.
@@ -21,7 +21,7 @@ Bypass permissions in Claude Code do **not** grant removal, merge, production de
 - **Versioning:** Several mains already carry Claude's **2.0.0** bump. Never revert 2.0.0. Do not bump further without Terrell's OK. The official next number after the 1.9.9 freeze is **2.1.1**, only with his OK. The older "stay on 1.9.6" line is superseded.
 - **Support addresses:** Prefer the app's own `@tkhub.app` inbox. Do not put personal Gmail or a personal phone in public pages. Confirm the live support address in the repo before changing it. Do not invent a new inbox.
 - **Apple / Play:** Enrollment has moved forward since some of these notes. Still: no store submit, no App Review reply, no CarPlay form, without Terrell's OK. Apps with an Extended Review / Developer Program warning are not resubmitted without a substantial change and his own words.
-- **Publish:** He presses Publish. Claude codes in GitHub. Rork is simulators only. Nothing goes live, gets merged to production, or is deployed to an owned live domain without his OK. APEX `main` auto-deploys the website — treat any merge as a production publish.
+- **Publish:** He presses Publish. Claude codes in GitHub. The app builder is simulators only. Nothing goes live, gets merged to production, or is deployed to an owned live domain without his OK. APEX `main` auto-deploys the website — treat any merge as a production publish.
 - **Crash reporting:** Do not add a new crash SDK or Firebase unless he asks. If reporting already exists, keep it. Signing up for a new tool needs his OK.
 - **100% done** is defined in `STANDARD.md`: every AUDIT item Present and passing tests, iOS/Android/web and the marketing site at parity, `PROGRESS.md` at 100% with a final verification report. That 100% is on the work branch and staging. Production publish still waits for his OK.
 
@@ -53,9 +53,9 @@ The order of value he already set, most cash first:
 - 4AM Files is files after dark. It is not Air and it is not NOIR.
 - TORQ on console is the same game, later. Not a second game.
 
-He wants every competitor's feature, done, and done better, plus the extra he named. A menu that opens a blank page does not count. Demo people on a live board do not count. A button that sends him to a Rork address does not count.
+He wants every competitor's feature, done, and done better, plus the extra he named. A menu that opens a blank page does not count. Demo people on a live board do not count. A button that sends him to an app-builder address does not count.
 
-He tests on his phone. He presses Publish. Builders edit GitHub. They do not type in a Rork chat, do not press "Fix with Rork," and do not spend Rork credits. If a frame is empty, say it is empty.
+He tests on his phone. He presses Publish. Builders edit GitHub. They do not type in the app builder's chat, do not press "Fix with" buttons in the builder, and do not spend app-builder credits. If a frame is empty, say it is empty.
 
 2. Brand
 One house. Not one skin.
@@ -114,7 +114,7 @@ Every public surface
 - A data-deletion URL renders. The Play listing can point at it.
 - The house support phone already used as a tel link stays (confirm the number in the live footer; do not invent a new one; do not put a personal number in public pages). tkhub.app is a text link.
 - Language switch stays where it already exists. Do not drop English, Spanish, Japanese, or Portuguese.
-- No rork.app, rork.live, or rork.work in the page, the button, the email, the store listing, or the family card, once he owns the domain.
+- No builder preview domains in the page, the button, the email, the store listing, or the family card, once he owns the domain.
 - Marketing site is the bare domain. The product, when it is a full app, is web.that-domain. They look related and they are not the same page.
 
 Trust
@@ -144,7 +144,7 @@ The Pass
 There is no priced product called The Pass in the locked notes. A release was once called a house pass. That is not a subscription.
 Do not build an all-apps bundle, and do not put Apex charts, Curb trips, NOIR gold, and TORQ$ in one balance.
 What "pass" means until he prices something:
-- A person can move from the house site to any live app without a Rork link or a dead button.
+- A person can move from the house site to any live app without an app-builder link or a dead button.
 - Signing in feels the same shape everywhere, against that app's own user table.
 - Paying in one client of an app unlocks the other clients of that same app.
 - The house card never claims a store listing that is not real.

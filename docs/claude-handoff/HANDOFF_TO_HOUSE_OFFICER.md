@@ -1,6 +1,6 @@
 # HANDOFF_TO_HOUSE_OFFICER — terrellfrancis.app
 
-This is a website-only session. There is no app-store binary and no Rork build. A push to the live branch can be a production publish — do not push without Terrell's OK. Play Console rows below are N/A unless this site links a real listing.
+This is a website-only session. There is no app-store binary and no app-builder build. A push to the live branch can be a production publish — do not push without Terrell's OK. Play Console rows below are N/A unless this site links a real listing.
 
 ## terrellfrancis.app: open items from the Claude cloud session (2026-11-13)
 
@@ -26,7 +26,7 @@ Work branch: `claude/sharp-franklin-6cwtfa` (pushing there does **not** deploy; 
 | H12 | **For Terrell, PR #8 (Talencia update, preview-first):** read-only check against his 2026-11-13 rules. (1) It **removes the Asurion part-time timeline entry** (commit `975c369`, "approved"); his rule says add-only, keep all old bullets, so that removal needs his explicit OK for that row. (2) It does **not show "Full-time (W-2)"** anywhere; his rule says the role is listed Full-time (W-2), never Contract (no "Contract" label appears). (3) It **renames** existing text "Talencia" → "Talencia by KAD" (meta description, preview text, Now card, structured data). (4) Whether its nine new bullets are shareable under his contracts is his call. This session did not edit, merge or comment on PR #8 or #9 (never work on Talencia) | His decision on his employer content | PR [terrellfrancistk-cpu/terrell-francis-portfolio#8](https://github.com/terrellfrancistk-cpu/terrell-francis-portfolio/pull/8) | `git diff` of the PR branch; `tests/e2e/vendor-names.spec.mjs` guards the W-2/Contract rule on this branch | **Yes** | Open |
 | H14 | **Create a separate free GitHub Pages repo for this site's previews** (Terrell, Nov 14: the shared `tkhub-preview` Pages site is near its size limit; new previews go to a per-app repo; old previews stay). Suggested: public repo `terrellfrancistk-cpu/terrellfrancis-preview`, Settings → Pages → Deploy from branch `main` / root. Not the portfolio repo itself: its Pages publishes the live terrellfrancis.app. This session cannot create repositories; once it exists, previews go there with `bash tests/make-preview.sh <commit> <dir>` (noindex on every page). | Preview hosting | GitHub (new repo + Pages setting) | Repo name back to this session | No | **Not needed (Nov 18):** the Nov 18 standing rules put previews back on `tkhub-preview` |
 
-Generic rows below come from the house template. For this website, rows about Play Console, App Store Connect, demo logins, store replies, Rork, and Unreal are **N/A** (no app binary, no listing).
+Generic rows below come from the house template. For this website, rows about Play Console, App Store Connect, demo logins, store replies, the app builder, and Unreal are **N/A** (no app binary, no listing).
 
 Each row: what to do, why cloud cannot, exact console or URL, evidence already collected, and whether it needs Terrell's OK. Give **vault entry names**, never passwords.
 
@@ -36,7 +36,7 @@ Each row: what to do, why cloud cannot, exact console or URL, evidence already c
 | Enter proven demo login in Play / ASC sign-in details | Signed-in Console | Play Console; App Store Connect | Vault names in STORE_REVIEW.md | Yes before resubmit | Open |
 | Post Resolution Center or Play policy reply | Signed-in Console | ASC / Play | Drafts in STORE_REVIEW.md | **Yes** | Do not post |
 | Resubmit a store build | Signed-in Console + billing | ASC / Play | STORE_REVIEW.md | **Yes** | Do not submit |
-| Rork simulator / rebuild | Credits and Rork GUI | Rork | GitHub is source of truth | **Yes** for credits or rebuilds | Open if needed |
+| App-builder simulator / rebuild | Credits and the builder GUI | App builder | GitHub is source of truth | **Yes** for credits or rebuilds | Open if needed |
 | Porkbun / DNS / porkbun-live | Signed-in DNS / host | Porkbun | Hosting notes in STATUS.md | **Yes** | Do not push |
 | Device / VoiceOver / TalkBack / fold / NFC demo video | Physical device or Mac | Ciara's Mac / Terrell's phone | STATUS.md | Video and submits: **Yes** | Open |
 | Turnstile / captcha signed-in visual | Often blocks headless | Staging or live look-only | — | If a production flag must change: **Yes** | Open |

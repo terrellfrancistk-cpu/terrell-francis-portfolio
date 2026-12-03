@@ -9,7 +9,7 @@ Source: ASCENDIUM export `00-START-HERE.md` Part C (13 Nov 2026), plus this hous
 - Plan facts (Meshy 1,100 credits, Higgsfield Max, etc.) come from the **5 Nov 2026 records** and the **8 Nov handoffs**. They are **not live balance checks**. Verify before assuming credits remain.
 - Claude Code tools are verified on the PCs that already have them. **Each Cowork space's connectors depend on how it was set up — mark them verify before relying on them.**
 - **Talencia is excluded** from these personal Claude / personal-account sessions. It has its own chat and rules. Do not put Talencia work, code, or company-specific details in these packs or sessions.
-- TORQ and Ascendium are **Unreal Engine only**, never Rork. Rork is for the phone apps' simulators and those apps' marketing sites.
+- TORQ and Ascendium are **Unreal Engine only**, never the app builder. The app builder is for the phone apps' simulators and those apps' marketing sites.
 
 Status keys: **working / installed** · **signed-in (Terrell signs in)** · **costs money (needs his OK per use)** · **needs fixing** · **available to add**.
 
@@ -18,14 +18,14 @@ Status keys: **working / installed** · **signed-in (Terrell signs in)** · **co
 ## C1. Claude itself (every Claude Code chat on the assigned PC)
 | Tool | Use | Status |
 |---|---|---|
-| Claude Code desktop (Code tab), local sessions per lane | Builds code, runs builds/tests, edits repos, writes docs | working (lanes include Master, Mobile Apps, Websites, Rork Publish, Ads, TORQ, ASCENDIUM; Personal Ops and Talencia are separate and out of scope here) |
+| Claude Code desktop (Code tab), local sessions per lane | Builds code, runs builds/tests, edits repos, writes docs | working (lanes include Master, Mobile Apps, Websites, App Publish, Ads, TORQ, ASCENDIUM; Personal Ops and Talencia are separate and out of scope here) |
 | Models: Opus 5.5, Sonnet 5.5, Haiku 5.5, Fable 5.1 | Fable is named for ROLE auto-apply work in the Websites lane | working per plan; weekly usage limits apply (hit 8 Nov, reset 10 Nov). Pace Ultra so it lasts until about a day before weekly reset, then use the remainder. |
 | Shell: PowerShell + Git Bash; file read/write/search | Everything local | working |
 | Subagents (general-purpose, Explore, Plan, web-fetch) and Workflows | Parallel research, reviews, big multi-step jobs | working (Workflows only when Terrell asks) |
 | Cross-session messaging + starting/handing off sessions | Chats coordinate (e.g. ASCENDIUM ↔ TORQ lock agreement) | working |
 | Web search + web fetch | Research, name screening, docs | working |
 | Built-in browser pane | Opens sites, previews dev servers; Terrell signs in himself | working |
-| Claude in Chrome (extension) | Works in Terrell's real Chrome with his sign-ins (Play Console, ad accounts, Rork, Grok publish) | working |
+| Claude in Chrome (extension) | Works in Terrell's real Chrome with his sign-ins (Play Console, ad accounts, the app builder, chat-tool publish) | working |
 | Computer use | Drives desktop apps (Unreal Editor click-throughs, Epic Launcher) with per-app approval | working |
 | Terminal panel | Runs commands in visible tabs | working |
 | Gmail connector (tkhub business Gmail) | Search, read, labels, drafts; sending only with his OK on the exact draft | working |
@@ -64,10 +64,10 @@ Machine split (do not share a compile queue): **TORQ = TK desktop** (machine `a6
 ## C3. AI generation and creative
 | Tool | Use | Status |
 |---|---|---|
-| Meshy AI (Pro, 1,100 credits/month on the 5 Nov record) | Text/image-to-3D models (props, vehicles, costume pieces, buildings) | signed-in + costs money. Passwordless email-code sign-in; codes still go to the **paused Grok inbox** — **move Meshy to Terrell's own email**. No API key is set up; if automation is wanted, he puts the key in an environment variable himself (never ask for or type it). OK credits per batch. Verify commercial rights per generation. TORQ and ASCENDIUM have **not used Meshy yet**. Prefer Blender/CC0 until sign-in and a credit OK are in place. |
+| Meshy AI (Pro, 1,100 credits/month on the 5 Nov record) | Text/image-to-3D models (props, vehicles, costume pieces, buildings) | signed-in + costs money. Passwordless email-code sign-in; codes still go to the **paused chat-tool inbox** — **move Meshy to Terrell's own email**. No API key is set up; if automation is wanted, he puts the key in an environment variable himself (never ask for or type it). OK credits per batch. Verify commercial rights per generation. TORQ and ASCENDIUM have **not used Meshy yet**. Prefer Blender/CC0 until sign-in and a credit OK are in place. |
 | Higgsfield (Max monthly on record, Google SSO) | AI video: trailers, promo footage, ad creative, cinematic references | signed-in + costs money. No generation or top-up without OK. |
 | Holo (Starter; Scale upgrade pending) | Ad creative (Ads lane) | signed-in + costs money. Do not upgrade without OK. |
-| Grok (xAI) | Hosts and publishes ROLE (tryrole.app) and Apex (Publish in Grok); old Grok bots are paused | signed-in (Grok inbox paused). He presses Publish. Do not publish without OK. |
+| AI chat host | Hosts and publishes ROLE (tryrole.app) and Apex (Publish in that tool); old chat bots are paused | signed-in (that inbox is paused). He presses Publish. Do not publish without OK. |
 | Claude (above) | Code, writing, research, design docs | working |
 | Add if wanted (all need his OK): Mixamo animations (free, Adobe sign-in), Cesium for Unreal (free plugin) + Cesium ion, Google Map Tiles API / Photorealistic 3D Tiles (Google Cloud account, billing, attribution and terms), voice (e.g. ElevenLabs), music licensing, motion capture | Optional world/avatar/audio upgrades | available to add + costs money where noted. TORQ's standing rule has been **Google Earth for looking only** — do not stream Google 3D Tiles until he picks a globe source (see Ascendium `OPEN_DECISIONS.md`). |
 
@@ -78,8 +78,8 @@ GUI-only tools run on House Officer's box; list exact asset requests (prompt, si
 ## C4. App building and publishing
 | Tool | Use | Status |
 |---|---|---|
-| Rork | Builds the TK Hub **mobile apps** (per-app Rork projects; web / iOS / Android simulators) and those apps' marketing sites | signed-in + costs money (credits need OK). No Rork branding visible. **Not** the build path for TORQ or ASCENDIUM. Do not type in a Rork chat or press Publish. |
-| GitHub `terrellfrancistk-cpu` | All repos (tryrole, rork-*, terrell-francis-portfolio, wrace-unreal, …), Actions, Pages | signed-in. **Needs fixing:** Actions fail to start on tryrole and rork-afterglow-live (billing); payment-method switch and 2FA before 7 Dec. He handles sign-in/2FA. |
+| App builder | Builds the TK Hub **mobile apps** (per-app app-builder projects; web / iOS / Android simulators) and those apps' marketing sites | signed-in + costs money (credits need OK). No app-builder branding visible. **Not** the build path for TORQ or ASCENDIUM. Do not type in the app builder's chat or press Publish. |
+| GitHub `terrellfrancistk-cpu` | All repos (tryrole, the per-app repos, terrell-francis-portfolio, wrace-unreal, …), Actions, Pages | signed-in. **Needs fixing:** Actions fail to start on tryrole and the Afterglow live repo (billing); payment-method switch and 2FA before 7 Dec. He handles sign-in/2FA. |
 | GitHub Pages | terrellfrancis.app (portfolio) deploys from main via pages.yml | working |
 | Porkbun | Domains and static hosting | signed-in (vault fill locked: don't retry). No domain buy without a cost OK. |
 | Vercel (team tkhub / tkhub2) | Some sites; **not** for ROLE or Apex | signed-in |
@@ -109,7 +109,7 @@ GUI-only tools run on House Officer's box; list exact asset requests (prompt, si
 ## C6. The TK Hub portfolio these tools serve
 - **Apps** (each session owns the app and its website, target 100% / "PERFECT"): ROLE, RADR, Booked, Apex, NOIR, AfterGlow, Zilt, Curb, Our People, plus the two website-only sessions (tkhub.app, terrellfrancis.app).
 - **Sites:** tryzilt.app, getoncurb.app, trybooked.app, tryafterglow.app, tryourpeople.app, trynoir.app, apexpeakofcare.app, terrellfrancis.app, tkhub.app, tryrole.app.
-- **Games:** TORQ (Unreal, driving; Steam + iOS + Android first, then consoles) and ASCENDIUM (Unreal, superhero MMO; same platform order). Not Rork.
+- **Games:** TORQ (Unreal, driving; Steam + iOS + Android first, then consoles) and ASCENDIUM (Unreal, superhero MMO; same platform order). Not the app builder.
 - **Not in these sessions:** Brylo, Bench Card, NEXUS RAIN, 4AM, Blip, IfNotMe, Threshold, ThisLot, OpenAir (do not start them). **Talencia is excluded.**
 
 How: tools that need a signed-in GUI are run by House Officer or by Terrell. Realistic sound, imagery, 3D and motion are required for "100% perfect."
