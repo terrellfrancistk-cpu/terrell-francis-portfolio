@@ -56,7 +56,7 @@ terrellfrancis.app is a static, single-page résumé site: no accounts, no forms
 | STG-2 | Present | Git history is the backup; rollback = revert the merge on `main` (pages.yml republishes) |
 | CI-1 | Present (CI green on PR #7 head `5c732d5` and PR #8 head `5d816d8`; visual is sandbox-only) | 164 tests in 18 spec files (152 run per pass; 12 are width-specific skips), plus the same suite against the minified production build (`npm run test:prod-build`, also a CI step); `.github/workflows/site-tests.yml` runs them on pull requests (production hosts refused) |
 | VER-1 | Present | Footer stays `v2.0.0`; no bump |
-| WEB-1 | Present | No rork hostnames (`smoke.spec.mjs`); bare domain is the site. Live HTTP 200 is on the handoff (sandbox proxy blocks the live host) |
+| WEB-1 | Present | No builder hostnames (`smoke.spec.mjs`); bare domain is the site. Live HTTP 200 is on the handoff (sandbox proxy blocks the live host) |
 
 ### SPEC items
 
@@ -140,7 +140,7 @@ terrellfrancis.app is a static, single-page résumé site: no accounts, no forms
 | STG-2 | Backups / undo script before dangerous policy changes | Partial / UNVERIFIED | Not re-probed on current main at pack time. Re-check in the first work block against the repo and a staging or allowed public URL. Do not guess Present. | Add or fix until Present, with tests. If a deletion seems required, use PROPOSED_REMOVALS.md and wait. |
 | CI-1 | CI and tests (unit, e2e drafts, isolation) | Partial / UNVERIFIED | Not re-probed on current main at pack time. Re-check in the first work block against the repo and a staging or allowed public URL. Do not guess Present. | Add or fix until Present, with tests. If a deletion seems required, use PROPOSED_REMOVALS.md and wait. |
 | VER-1 | Versioning: no freelance bumps; never revert 2.0.0 | Partial | Not an app-store binary. Do not invent a version bump. Never revert prior Claude work on the portfolio. | Add or fix until Present, with tests. If a deletion seems required, use PROPOSED_REMOVALS.md and wait. |
-| WEB-1 | Marketing site + web app as SPEC requires; no Rork hostnames | Partial / UNVERIFIED | Owned site: https://terrellfrancis.app. GitHub Pages from terrell-francis-portfolio (CNAME terrellfrancis.app). Last known live with HTTP 200 (Nov 11). This is the one site that may show his personal contact if it is already on the live page — confirm, do not invent new personal data, and do not put personal contact on TK Hub product sites. | Add or fix until Present, with tests. If a deletion seems required, use PROPOSED_REMOVALS.md and wait. |
+| WEB-1 | Marketing site + web app as SPEC requires; no builder hostnames | Partial / UNVERIFIED | Owned site: https://terrellfrancis.app. GitHub Pages from terrell-francis-portfolio (CNAME terrellfrancis.app). Last known live with HTTP 200 (Nov 11). This is the one site that may show his personal contact if it is already on the live page — confirm, do not invent new personal data, and do not put personal contact on TK Hub product sites. | Add or fix until Present, with tests. If a deletion seems required, use PROPOSED_REMOVALS.md and wait. |
 
 ## SPEC audit (official production spec)
 

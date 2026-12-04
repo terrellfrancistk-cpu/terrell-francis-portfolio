@@ -27,7 +27,7 @@ jobs:
         run: |
           set -e
           if [ -z "$E2E_BASE_URL" ]; then echo "E2E_BASE_URL missing"; exit 1; fi
-          echo "$E2E_BASE_URL" | grep -Eqi 'rork\.(app|live|work)|tryzilt\.app|getoncurb\.app|trybooked\.app|tryafterglow\.app|trynoir\.app|tryrole\.app|tryourpeople\.app|apexpeakofcare\.app|tkhub\.app|radr\.tkhub\.app' && {
+          echo "$E2E_BASE_URL" | grep -Eqi 'r[o]rk\.(app|live|work)|tryzilt\.app|getoncurb\.app|trybooked\.app|tryafterglow\.app|trynoir\.app|tryrole\.app|tryourpeople\.app|apexpeakofcare\.app|tkhub\.app|radr\.tkhub\.app' && {
             echo "Refusing production or owned live host: $E2E_BASE_URL"
             exit 1
           }

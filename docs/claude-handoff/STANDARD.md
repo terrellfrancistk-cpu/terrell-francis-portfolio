@@ -50,7 +50,7 @@ These are not optional features. They are the way Claude is allowed to work so f
 | RAIL-5 | No production deploys, merges, or store submits without Terrell's OK | PRs stay open for review. Migrations, functions, DNS, publishes, and store submits wait. |
 | RAIL-6 | Never revert existing work, especially Claude's | Fix forward. Keep 2.0.0 where it already landed. Keep title/bundle changes (for example TORQ: Drive the World, `com.tkhub.torq`). |
 | RAIL-7 | Small, reviewable PRs | One topic per PR, branch from current `main`, plain description, squash merge only after OK, no force-push. |
-| RAIL-8 | Rork is simulators only | GitHub is the source of truth. Claude codes in GitHub. Rork is not used to edit or publish unless Terrell explicitly asks. |
+| RAIL-8 | The app builder is simulators only | GitHub is the source of truth. Claude codes in GitHub. The app builder is not used to edit or publish unless Terrell explicitly asks. |
 | RAIL-9 | No secrets in git or in chat | Vault entry names only. `.env` is gitignored. Only publishable keys belong in the client. |
 | RAIL-10 | One app at a time; Ultracode off for routine work | Do not start the next app until this app's gap build is done or blocked. |
 
@@ -112,7 +112,7 @@ These are not optional features. They are the way Claude is allowed to work so f
 
 | ID | Requirement | Present means |
 |---|---|---|
-| COM-1 | Transactional email works | Sign-in codes, magic links, receipts, and security notices send from the owned domain, not a rork.live preview. From / Reply-To use the app support inbox. |
+| COM-1 | Transactional email works | Sign-in codes, magic links, receipts, and security notices send from the owned domain, not a builder preview domain. From / Reply-To use the app support inbox. |
 | COM-2 | Push | Consent, APNs / FCM configured in the secret store (not printed), payloads have no sensitive data, a visible indicator if the app records. |
 | COM-3 | SMS | Only after the campaign is approved. Consent language, STOP/HELP, marketing vs transactional. If not approved, email remains the path. |
 
@@ -186,11 +186,11 @@ TORQ is an exception in the SPEC: no ads, no IAP, no subscriptions, no cash-out,
 ## 11. Hosting and deploy notes (all apps)
 
 - **GitHub is the source of truth.** Org `terrellfrancistk-cpu`. Claude codes in GitHub.
-- **Rork is for cloud iOS/Android simulators and previews only.** A stale Rork copy must never push over `main`. Stop simulators when idle. Credits need Terrell's OK.
+- **The app builder is for cloud iOS/Android simulators and previews only.** A stale app-builder copy must never push over `main`. Stop simulators when idle. Credits need Terrell's OK.
 - **APEX:** merging to `main` auto-deploys apexpeakofcare.app. Treat any further merge as a production publish.
 - **tkhub.app:** a push to `porkbun-live` deploys immediately. `/wrace` and `/torq` stay redirect stubs to `/` (Terrell approved the WRACE removal Nov 13; TORQ isn't ready). `/drive/` ("Drive · TK Hub", Terrell's own game, not TORQ) must stay live and playable; never stub or redirect it.
 - **Zilt Play 2.0.0** was in review as of Nov 9, 2026. Do not touch that review (do not pull, replace, or alter the submission) until Terrell says otherwise.
-- **ROLE publish** and the **NOIR Rork rebuild** have been on hold until Terrell says go.
+- **ROLE publish** and the **NOIR app-builder rebuild** have been on hold until Terrell says go.
 
 ---
 

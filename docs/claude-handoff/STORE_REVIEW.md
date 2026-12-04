@@ -49,7 +49,7 @@ Prove sign-in on staging or in a headless Playwright run against a **non-product
 - [ ] Account deletion in the app (type DELETE) and a public web deletion page
 - [ ] Privacy policy URL renders; App Privacy label matches the code; Privacy Manifest present
 - [ ] Sign in with Apple uses a correct system-style control if Apple sign-in is offered
-- [ ] No leftover builder names, no Rork hostnames, no personal contact, no fake data as live
+- [ ] No leftover builder names, no builder hostnames, no personal contact, no fake data as live
 - [ ] IAP / subscriptions only if the product actually sells digital goods that way; TORQ must not add IAP
 - [ ] Permissions and required-reason APIs are honest
 - [ ] Support contact works

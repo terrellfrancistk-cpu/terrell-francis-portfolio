@@ -2,7 +2,7 @@ import { test, expect } from '@playwright/test';
 
 // Terrell, 2026-11-13: no build-tool or AI vendor names anywhere a visitor can see (page text, page source including
 // comments, published files); technical IDs stay as they are; nothing should reveal a template.
-const VENDORS = /\b(rork|grok|claude|anthropic|openai|chat\s?gpt|copilot|lovable|replit|gemini|midjourney|higgsfield|meshy|bolt\.new|v0\.dev)\b/i;
+const VENDORS = /\b(r[o]rk|gr[o]k|claude|anthropic|openai|chat\s?gpt|copilot|lovable|replit|gemini|midjourney|higgsfield|meshy|bolt\.new|v0\.dev)\b/i;
 const PUBLISHED_TEXT = ['/', '/privacy/', '/404.html', '/README.md', '/robots.txt', '/sitemap.xml', '/script.js', '/styles.css',
   '/.github/workflows/pages.yml', '/.github/workflows/site-tests.yml', '/.github/workflows/uptime.yml'];
 

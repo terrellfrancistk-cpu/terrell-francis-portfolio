@@ -1,6 +1,6 @@
 # SPEC — terrellfrancis.app
 
-Official production spec from the TKHub Solutions Grok chat, sanitized (no secrets, no personal contact values, no other-company details). If a line conflicts with the pack safety rails, versioning, or Rule #1, the pack rails win.
+Official production spec from the TKHub Solutions planning chat, sanitized (no secrets, no personal contact values, no other-company details). If a line conflicts with the pack safety rails, versioning, or Rule #1, the pack rails win.
 
 This session owns only the personal portfolio website. It is not a TK Hub product app.
 
